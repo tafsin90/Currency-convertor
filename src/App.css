@@ -1,0 +1,81 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI';
+}
+
+.all {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background: #f5f7fb;
+}
+
+.main-container {
+    width: 32vw;
+    height: 40vh;
+    gap: 1.5rem;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 15px 40px rgba(15, 23, 42, 0.233);
+}
+
+.from, .to {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.from-select, .to-select,
+.from-input, .to-input {
+    
+    padding: 10px 16px;
+    border: 1px solid #d2d7e3;
+    border-radius: 10px;
+    font-size: 18px;
+    background-color: #f8faff;
+
+}
+
+.from-select:focus,
+.to-select:focus,
+.from-input:focus,
+.to-input:focus {
+    outline: none;
+
+}
+
+.to-text {
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+
+}
+
+.button {
+    margin-top: 16px;
+    width: 32vw;
+    padding: 14px 0 14px 0;
+    border: none;
+    border-radius: 12px;
+    background: #2563eb;
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+
+}
+
+.button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(37, 99, 235, 0.25);
+}
